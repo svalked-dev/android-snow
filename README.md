@@ -1,2 +1,4 @@
-fork of github.com/svalked-dev/niri-snow
+forked 
+github.com/svalked-dev/niri-snow
 but for android
+snow lightweight wallpapers
